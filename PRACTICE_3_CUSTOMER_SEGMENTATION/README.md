@@ -28,3 +28,7 @@ Nếu không truyền đường dẫn ảnh, chương trình sinh ảnh phong c�
 - Xem docs/ALGORITHMS_FROM_SCRATCH.md để biết Purpose, Input, Output, Training và Inference của từng thuật toán.
 
 Thư viện: NumPy, Pandas, Matplotlib, Pillow, Flask, pytest. Không phụ thuộc Scikit-learn hoặc scikit-image.
+
+## Biểu đồ và phân tích kết quả
+
+Xem [PHÂN TÍCH BIỂU ĐỒ](docs/PHAN_TICH_BIEU_DO.md) để xem trực tiếp trên GitHub các biểu đồ Silhouette, so sánh thuật toán, quy mô cụm và hướng dẫn đọc kết quả.
