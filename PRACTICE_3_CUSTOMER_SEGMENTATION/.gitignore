@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.venv/
+outputs/*
+!outputs/.gitkeep
+!outputs/figures/
+!outputs/segmented_images/
+!outputs/metrics/
+outputs/figures/*
+!outputs/figures/*.png
+outputs/segmented_images/*
+!outputs/segmented_images/*.png
+outputs/metrics/*
+!outputs/metrics/*.csv
+!outputs/metrics/*.json
